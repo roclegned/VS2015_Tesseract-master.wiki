@@ -8,5 +8,6 @@ Welcome to the VS2015_Tesseract-master wiki!
 
 
 下面是网上一篇博客，值得入门学习：
+
 http://www.cnblogs.com/Crysaty/p/6437595.html
 
