@@ -11,3 +11,9 @@ Welcome to the VS2015_Tesseract-master wiki!
 
 http://www.cnblogs.com/Crysaty/p/6437595.html
 
+
+4.1 版本重定义了_WIN32_WINNT 0x0501 为了支持xp系统
+
+
+
+
